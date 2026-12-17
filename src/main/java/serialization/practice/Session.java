@@ -1,4 +1,4 @@
-package serialization;
+package serialization.practice;
 
 import java.io.*;
 
